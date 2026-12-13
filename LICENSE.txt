@@ -1,0 +1,8 @@
+Next Door
+Copyright © 2026 Alan Araujo. Todos os direitos reservados.
+
+Este software (código, telas, textos, marca, ícones e demais materiais) é propriedade
+exclusiva do autor. Não é concedida nenhuma licença de uso, cópia, modificação, distribuição,
+sublicenciamento ou venda, total ou parcial, sem autorização prévia e por escrito do autor.
+O fato de os arquivos das telas serem entregues ao navegador não autoriza a sua reprodução.
+Proteção pela Lei nº 9.609/1998 (programas de computador) e Lei nº 9.610/1998 (direitos autorais).
